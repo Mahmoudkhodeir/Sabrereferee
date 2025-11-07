@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sabre Referee Test</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<main class="container">
+<header><h1>Sabre Referee Test — 10 clips</h1></header>
+<section class="card" id="testCard">
+  <div id="meta">Question <strong id="qIndex">0</strong>/<span id="qTotal">0</span> <span id="timer" class="timer">00:15</span></div>
+  <div id="videoWrap"><video id="clip" class="video" controls></video></div>
+  <div id="sideChoice" class="card"><strong>Choose side:</strong><div style="margin-top:8px"><button class="sideBtn" data-side="Left">Left</button><button class="sideBtn" data-side="Right">Right</button><button class="sideBtn" data-side="Neither">Neither</button></div></div>
+  <div id="actionChoice" class="card"><strong>Choose action:</strong><div id="actionsGrid" class="answer-grid"></div></div>
+  <div style="margin-top:8px"><button id="submitBtn" disabled>Submit</button><button id="nextBtn" disabled>Next</button></div>
+</section>
+<section id="result" class="card" style="display:none"><h2>Results</h2><div id="score"></div><button id="restartBtn">Restart</button></section>
+<footer><small>Admin: go to <a href="admin.html">Admin panel</a> (login required)</small></footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

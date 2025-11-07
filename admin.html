@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Admin — Sabre Test</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<main class="container">
+<header><h1>Admin Panel</h1></header>
+<section class="card" id="loginCard">
+  <h3>Login as Admin</h3>
+  <form id="loginForm"><input name="email" placeholder="Email" value="admin@local" /><input name="password" type="password" placeholder="Password" value="admin123" /><button>Login</button></form>
+</section>
+<section class="card" id="adminCard" style="display:none">
+  <h3>Upload a new clip</h3>
+  <form id="uploadForm">
+    <div><label>Video file: <input type="file" name="video" accept="video/*" required></label></div>
+    <div><label>Title: <input name="title" /></label></div>
+    <div><label>Side: <select name="side"><option>Left</option><option>Right</option><option>Neither</option></select></label></div>
+    <div><label>Action: <select name="action"><option>Attack</option><option>Counter-attack</option><option>Riposte</option><option>Remise</option><option>Reprise</option><option>Simultaneous</option><option>Card</option></select></label></div>
+    <div><label>Question text: <input name="questionText" value="Identify the correct call" /></label></div>
+    <div style="margin-top:8px"><button>Upload & Create Question</button></div>
+  </form>
+  <hr/>
+  <h3>Existing clips</h3>
+  <div id="clipsList"></div>
+  <div style="margin-top:12px"><button id="logoutBtn">Logout</button></div>
+</section>
+<script src="admin.js"></script>
+</main>
+</body>
+</html>
